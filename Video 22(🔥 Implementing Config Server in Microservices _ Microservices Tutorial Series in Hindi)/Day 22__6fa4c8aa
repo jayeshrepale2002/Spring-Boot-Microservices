@@ -1,0 +1,3 @@
+In this video, we will learn about implementation of Config server. It basically provides Client-Server Architecture. We will create new spring project for this and dependencies will be config server and eureka discovery client because this will also be our microservice.
+
+We have created 2-3 config files on github and we have used that github url in config file service yml config file.

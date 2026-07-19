@@ -1,0 +1,6 @@
+In this video, we are going to implement rate limiter using resilience4j in microservices. 	
+
+We have @Ratelimiter annotation in it to implement.
+
+We need to download JMeter to test this.
+

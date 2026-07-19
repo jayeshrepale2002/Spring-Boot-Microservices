@@ -1,0 +1,13 @@
+In this video, we are going to learn about rate limiter.
+
+This functionality allows limiting access to some service.
+
+Rate Limiter make services highly available by limiting the number of calls we could process in specific windows.
+
+
+we do rate limiting because of two below reasons:
+1) Security
+2) Performance
+
+
+Itt provides high availability and scalability as well.

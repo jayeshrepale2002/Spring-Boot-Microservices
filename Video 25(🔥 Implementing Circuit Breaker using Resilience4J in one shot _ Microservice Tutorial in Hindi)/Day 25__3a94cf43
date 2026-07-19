@@ -1,0 +1,7 @@
+In this video, we are going to see the implementation of circuit breaker in microservices using library resilience4j.
+
+You can call this circuit breaker pattern in any of the service which is calling other services.
+
+We need dependencies like actuator and aop for this to monitor health of endpoints.
+
+We need resilience4j spring boot maven dependency as well. 

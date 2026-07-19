@@ -1,0 +1,10 @@
+In this video, we are going to see the implementation of Spring Security at API GATEWAY using OKTA.
+
+
+We need some dependencies here which are okta spring boot starter and spring boot starter security.
+
+
+We need to use @EnaleWebFluxSecurity annotation in configuration file as okta configurations doesn't work with traditional servlet containers.
+
+
+Watch the video for understanding and implementation.

@@ -1,0 +1,11 @@
+In this video, we are going to see the major challenge while implement security in microservices.
+
+
+We need 3 dependencies which are okta, security and oauth2.
+
+We need to implement security on internal services which are user service, rating service and hotel services.
+
+Here user service is also acting as client because we are calling other 2 services using these services. So we need to make client configurations also at user service.
+
+
+We need  to make configurations in yml file of user service refer video for this.

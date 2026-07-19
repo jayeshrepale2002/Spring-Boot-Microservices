@@ -1,0 +1,9 @@
+Here, we will learn about how fault tolerance gets takes place in microservices.  Here, what if one microservice is down, it can't communicate with other microservices then. So here solution is circuit breaker.
+Circuit breaker works on 3 states. i.e. close, open, half-open. If state is close then everything is fine everything is working perfectly.
+
+Lets suppose if userservice sends request to ratingservice more than 5 times and it doesn't get response back from ratingservice then circuit breaker goes to open state. It has crossed this threshold value.
+
+when service is not getting response back from rating service then it will try to send few requests lets say 3 requests again after some specific time lets say x. And at this time circuit breaker will go to half open state. Here 3 and x is configurable.
+
+
+We can use resilience4j library for this to use circuit breaker pattern.

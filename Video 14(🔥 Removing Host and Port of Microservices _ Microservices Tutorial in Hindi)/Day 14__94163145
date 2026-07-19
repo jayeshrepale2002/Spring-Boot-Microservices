@@ -1,0 +1,6 @@
+In this video, we are going to learn about removing host and port of microservices. 
+
+We should use @LoadBalanced for this in config class with @Bean annotation.	
+
+
+We don't have as such concept in this video, just watch video when you are brushing up things.

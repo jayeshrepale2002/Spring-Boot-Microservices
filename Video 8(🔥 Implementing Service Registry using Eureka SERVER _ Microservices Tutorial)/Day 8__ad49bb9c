@@ -1,0 +1,1 @@
+In this video, we are going to implement service discovery(registry) using Eureka server. We need cloud bootstrap and eureka server dependencies for this.

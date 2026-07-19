@@ -1,0 +1,18 @@
+In this video, we are going to learn about feign client.
+
+It is an option for restTemplate.
+
+It is a declarative HTTP web client developed by Netflix.
+
+If you want to use Feign, create an interface and annotate it.
+
+It is a widely approach than restTemplate.
+
+We have to use spring-cloud-starter-openfeign dependency to use feign client.
+
+We need to use @EnableFeignClients annotation in main application file.
+
+we need to use @FeignClient annotation in HotelService. And this hotelservice will be interface.
+
+
+Just watch the video if you don't understand.

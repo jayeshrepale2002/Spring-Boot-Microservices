@@ -1,0 +1,4 @@
+In this video, we will learn about config server in microservices.
+
+
+Config server hum create karenge which will be one microservice can be useful for deploying or pushing local things on external cloud or server. It means externalizing these local config files or things. It basically provides Client-Server Architecture.

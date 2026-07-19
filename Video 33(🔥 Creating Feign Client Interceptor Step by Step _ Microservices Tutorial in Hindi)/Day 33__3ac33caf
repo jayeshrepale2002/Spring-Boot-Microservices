@@ -1,0 +1,5 @@
+In this video, we are going to create feign client intercepter step by step.
+
+Interceptor blocks the coming http request and then adds the header in it with bearer token and forwards that request further.
+
+Refer video for this.

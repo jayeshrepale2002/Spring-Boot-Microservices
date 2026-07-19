@@ -1,0 +1,35 @@
+In this video, we are going to create 3 services which are Hotel Service, User Service and Rating Service.
+
+In microservices, it is possible to create services in different tech stacks for example, we can create hotel service in django, user service in java and rating service in node. We can communicate between these services.
+
+
+It is possible that we can have different configurations in every different service so for that we need config service. 
+
+
+We can use API Gateway to get every request from client and pass that request to their respective service.
+
+
+We can use OKTA Auth for authentication.
+
+
+We can use Service Registry to register all these services.
+
+
+
+It is possible that above three services are running on different servers so we need service registry to register all three services at one place.
+
+
+
+User Service  =  http:/192.168.56.01:8080/
+
+
+Rating Service  =   http:/192.168.56.02:8080/
+
+
+Hotel Service  =  http:/192.168.56.03:8080/ 
+
+
+We can track all the information of services in service registry.
+
+
+we can use service name instead of their address to call services.

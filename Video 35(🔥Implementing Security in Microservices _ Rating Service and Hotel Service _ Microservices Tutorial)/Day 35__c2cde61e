@@ -1,0 +1,7 @@
+In this video, we are going to see how to implement security on rating and hotel services.
+
+We need 2 dependencies here which are spring security and okta.
+
+We need to write okta and oauth2 configurations in yml file of the rating and hotel services.
+
+We have also used spring security annotations on controller methods for authorized roles.

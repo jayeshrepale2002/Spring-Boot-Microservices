@@ -1,0 +1,10 @@
+In this video, we are going to learn about securing microservices with spring security and okta auth. Understanding workflow, OAuth, JWT.
+
+
+We will implement okta at API gateway and it will create one token at the time of authentication.
+
+
+It provides both authentication and authorization.
+
+
+Whenever request comes from client it will go to api gateway and then it will request okta for token, it will return token to api gateway and then api gateway will return that token with response to client and next time again it will send request + token to api gateway and then will further send that token with header to service and this service will verify that token and only if it verifies then only it will send back the response.

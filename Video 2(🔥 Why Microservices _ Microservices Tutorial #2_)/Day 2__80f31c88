@@ -1,0 +1,37 @@
+In this video, we are going to see monolithic vs microservices.
+
+
+Monolithic Architecture: 
+
+
+1) Multiple components are combined in single large app
+
+2) Single Code Base
+
+3) Deployed in single bundle
+
+4) Change in one service then whole app is redeployed
+
+5) Building problem: developers has to communicate
+
+6) Problem in scale
+
+7) Cumbersome over time
+
+
+
+
+Microservices Architecture:
+
+
+1) Large apps are divided into small parts
+
+2) Different codebase
+
+3) Each module managed independently
+
+4) Different tech stack
+
+5) Handling microservices is complex
+
+
